@@ -1,0 +1,1214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="KV Store - Your premium one-stop shop for everything you need. Find electronics, fashion, home products, beauty, sports, and accessories at unbeatable prices.">
+    <meta name="keywords" content="e-commerce, shop, electronics, fashion, sports, beauty, KV Store, buy online">
+    <meta name="author" content="KV Store">
+    <title>KV Store | Everything You Need</title>
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Announcement Bar -->
+    <div class="announcement-bar">
+        <div class="announcement-bar-content">
+            <span class="announcement-text" id="announcementText">Free Shipping on orders over ₹499 | Easy 30-Day Returns</span>
+        </div>
+    </div>
+
+    <!-- Header / Navigation -->
+    <header class="header" id="mainHeader">
+        <div class="container nav-container">
+            <!-- Logo -->
+            <a href="#" class="logo" id="logoLink">
+                <div class="logo-icon">K</div>
+                <span>KV Store</span>
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="nav-menu" id="navMenu">
+                <a href="#" class="nav-link">Home</a>
+                <a href="#categories" class="nav-link">Categories</a>
+                <a href="#deals" class="nav-link">Deals</a>
+                <a href="#best-sellers" class="nav-link">Best Sellers</a>
+                <a href="#about" class="nav-link">Story</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+            </nav>
+
+            <!-- Actions (Search & Icons) -->
+            <div class="nav-actions">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search products..." class="search-input" id="searchInput">
+                    <button class="search-btn" aria-label="Search">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                    </button>
+                </div>
+
+                <!-- Profile -->
+                <button class="action-btn" aria-label="Account Profile" id="profileBtn">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                </button>
+
+                <!-- Cart -->
+                <button class="action-btn" aria-label="Shopping Cart" id="cartBtn">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+
+                <!-- Menu Toggle (Mobile) -->
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section Slider -->
+        <section class="hero">
+            <div class="hero-decor-blob-1"></div>
+            <div class="hero-decor-blob-2"></div>
+            
+            <div class="hero-slider-wrapper">
+                <div class="hero-slider" id="heroSlider">
+                    <!-- Slide 1 -->
+                    <div class="hero-slide">
+                        <div class="container hero-grid">
+                            <div class="hero-content">
+                                <span class="hero-sub">Your One-Stop Shop</span>
+                                <h1 class="hero-title">Everything<br>You Need</h1>
+                                <p class="hero-desc">Top quality products, unbeatable prices and a seamless shopping experience built just for you.</p>
+                                <div class="hero-actions">
+                                    <a href="#deals" class="btn btn-primary">Shop Now</a>
+                                    <a href="#categories" class="btn btn-secondary">Browse Categories</a>
+                                </div>
+                            </div>
+                            <div class="hero-image-container">
+                                <div class="hero-image-bg"></div>
+                                <img src="assets/hero-showcase.png" alt="KV Store Premium Showcase" class="hero-image" width="550" height="500">
+                                
+                                <!-- Floating Trust Card -->
+                                <div class="hero-trust-card">
+                                    <div class="hero-avatar-group">
+                                        <div class="hero-avatar">A</div>
+                                        <div class="hero-avatar" style="background-color: var(--accent); color: var(--primary);">S</div>
+                                        <div class="hero-avatar">R</div>
+                                        <div class="hero-avatar">+10k</div>
+                                    </div>
+                                    <div class="hero-trust-info">
+                                        <div class="hero-trust-stars">★★★★★</div>
+                                        <div class="hero-trust-text">4.9 Rated by Customers</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 2 -->
+                    <div class="hero-slide">
+                        <div class="container hero-grid">
+                            <div class="hero-content">
+                                <span class="hero-sub">Just Released</span>
+                                <h1 class="hero-title">The Luxury<br>Minimalist</h1>
+                                <p class="hero-desc">Discover timeless garments and everyday items, curated to elevate your daily routine with pure comfort.</p>
+                                <div class="hero-actions">
+                                    <a href="#best-sellers" class="btn btn-primary">Shop Collection</a>
+                                    <a href="#deals" class="btn btn-secondary">View Deals</a>
+                                </div>
+                            </div>
+                            <div class="hero-image-container">
+                                <div class="hero-image-bg"></div>
+                                <img src="assets/banner-luxury.png" alt="KV Luxury Collection" class="hero-image" width="550" height="500" style="object-fit: cover; border-radius: var(--border-radius-md); max-height: 480px; width: 100%;">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Slide 3 -->
+                    <div class="hero-slide">
+                        <div class="container hero-grid">
+                            <div class="hero-content">
+                                <span class="hero-sub">Crafted With Care</span>
+                                <h1 class="hero-title">Artisanal &<br>Authentic</h1>
+                                <p class="hero-desc">Every piece tells a story of meticulous selection, ethical sourcing, and hand-inspected safety.</p>
+                                <div class="hero-actions">
+                                    <a href="#about" class="btn btn-primary">Our Story</a>
+                                    <a href="#faq" class="btn btn-secondary">Learn More</a>
+                                </div>
+                            </div>
+                            <div class="hero-image-container">
+                                <div class="hero-image-bg"></div>
+                                <img src="assets/story-brand.png" alt="KV Story Craftsmanship" class="hero-image" width="550" height="500" style="object-fit: cover; border-radius: var(--border-radius-md); max-height: 480px; width: 100%;">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slider Controls -->
+            <button class="slider-arrow prev" id="sliderPrev" aria-label="Previous Slide">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"></polyline></svg>
+            </button>
+            <button class="slider-arrow next" id="sliderNext" aria-label="Next Slide">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"></polyline></svg>
+            </button>
+
+            <!-- Slider Dots -->
+            <div class="slider-dots">
+                <span class="slider-dot active"></span>
+                <span class="slider-dot"></span>
+                <span class="slider-dot"></span>
+            </div>
+        </section>
+
+        <!-- Features Bar Section / Trust Strip -->
+        <section class="features-bar">
+            <div class="container">
+                <div class="features-grid">
+                    <!-- Feature 1 -->
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle></svg>
+                        </div>
+                        <div>
+                            <h3 class="feature-title">Fast Shipping</h3>
+                            <p class="feature-desc">On orders over ₹499</p>
+                        </div>
+                    </div>
+                    <!-- Feature 2 -->
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"></polyline><polyline points="1 20 1 14 7 14"></polyline><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>
+                        </div>
+                        <div>
+                            <h3 class="feature-title">Easy Returns</h3>
+                            <p class="feature-desc">30 days return policy</p>
+                        </div>
+                    </div>
+                    <!-- Feature 3 -->
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2" ry="2"></rect><line x1="2" y1="10" x2="22" y2="10"></line></svg>
+                        </div>
+                        <div>
+                            <h3 class="feature-title">Secure Payment</h3>
+                            <p class="feature-desc">100% secure checkout</p>
+                        </div>
+                    </div>
+                    <!-- Feature 4 -->
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="7"></circle><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline></svg>
+                        </div>
+                        <div>
+                            <h3 class="feature-title">Customer Support</h3>
+                            <p class="feature-desc">24/7 dedicated support</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Shop by Category Section -->
+        <section class="section-margin" id="categories">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <h2 class="section-title">Shop by Category</h2>
+                        <p class="section-subtitle">Explore our top categories and find exactly what you need</p>
+                    </div>
+                    <a href="#" class="view-all-link">View All</a>
+                </div>
+
+                <div class="categories-grid">
+                    <!-- Cat 1 -->
+                    <div class="category-card" onclick="location.href='#';">
+                        <div class="category-image-wrapper">
+                            <img src="assets/cat-electronics.png" alt="Electronics Category" class="category-image" width="120" height="120">
+                        </div>
+                        <span class="category-name">Electronics</span>
+                    </div>
+                    <!-- Cat 2 -->
+                    <div class="category-card" onclick="location.href='#';">
+                        <div class="category-image-wrapper">
+                            <img src="assets/cat-fashion.png" alt="Fashion Category" class="category-image" width="120" height="120">
+                        </div>
+                        <span class="category-name">Fashion</span>
+                    </div>
+                    <!-- Cat 3 -->
+                    <div class="category-card" onclick="location.href='#';">
+                        <div class="category-image-wrapper">
+                            <img src="assets/cat-kitchen.png" alt="Home & Kitchen Category" class="category-image" width="120" height="120">
+                        </div>
+                        <span class="category-name">Home & Kitchen</span>
+                    </div>
+                    <!-- Cat 4 -->
+                    <div class="category-card" onclick="location.href='#';">
+                        <div class="category-image-wrapper">
+                            <img src="assets/cat-beauty.png" alt="Beauty Category" class="category-image" width="120" height="120">
+                        </div>
+                        <span class="category-name">Beauty</span>
+                    </div>
+                    <!-- Cat 5 -->
+                    <div class="category-card" onclick="location.href='#';">
+                        <div class="category-image-wrapper">
+                            <img src="assets/cat-sports.png" alt="Sports Category" class="category-image" width="120" height="120">
+                        </div>
+                        <span class="category-name">Sports</span>
+                    </div>
+                    <!-- Cat 6 -->
+                    <div class="category-card" onclick="location.href='#';">
+                        <div class="category-image-wrapper">
+                            <img src="assets/cat-accessories.png" alt="Accessories Category" class="category-image" width="120" height="120">
+                        </div>
+                        <span class="category-name">Accessories</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Collection Banner Section -->
+        <section class="section-margin">
+            <div class="container">
+                <div class="featured-collection">
+                    <img src="assets/banner-luxury.png" alt="Luxury Featured Collection" class="collection-image">
+                    <div class="collection-content">
+                        <span class="collection-tag">Luxury Edit</span>
+                        <h2 class="collection-title">The Luxury Minimalist<br>Collection</h2>
+                        <p class="collection-desc">Curated essentials designed with neutral tones, sustainable materials, and a timeless editorial aesthetic.</p>
+                        <div>
+                            <a href="#best-sellers" class="btn btn-primary">Shop Collection</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Best Sellers Section (2 Rows of 4 Cards) -->
+        <section class="section-margin" id="best-sellers">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <h2 class="section-title">Best Sellers</h2>
+                        <p class="section-subtitle">Voted by our community — top performing products with premium ratings</p>
+                    </div>
+                    <a href="#" class="view-all-link">Explore All</a>
+                </div>
+
+                <div class="best-sellers-grid">
+                    <!-- Row 1 / Product 1 -->
+                    <div class="product-card">
+                        <span class="product-tag" style="background-color: var(--danger);">Hot</span>
+                        <div class="product-image-wrapper">
+                            <img src="assets/best-perfume.png" alt="Luxury Perfume" class="product-image" width="150" height="150">
+                        </div>
+                        <button class="product-quick-add" data-product="Luxury Signature Perfume">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                            Quick Add
+                        </button>
+                        <div class="product-details">
+                            <h3 class="product-title">Luxury Perfume</h3>
+                            <div class="product-rating">★★★★★</div>
+                            <span class="product-price">₹3,499</span>
+                        </div>
+                    </div>
+
+                    <!-- Row 1 / Product 2 -->
+                    <div class="product-card">
+                        <span class="product-tag">Popular</span>
+                        <div class="product-image-wrapper">
+                            <img src="assets/best-wallet.png" alt="Leather Cardholder" class="product-image" width="150" height="150">
+                        </div>
+                        <button class="product-quick-add" data-product="Premium Leather Wallet">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                            Quick Add
+                        </button>
+                        <div class="product-details">
+                            <h3 class="product-title">Leather Cardholder</h3>
+                            <div class="product-rating">★★★★★</div>
+                            <span class="product-price">₹1,199</span>
+                        </div>
+                    </div>
+
+                    <!-- Row 1 / Product 3 -->
+                    <div class="product-card">
+                        <span class="product-tag">Trending</span>
+                        <div class="product-image-wrapper">
+                            <img src="assets/best-sunglasses.png" alt="Classic Sunglasses" class="product-image" width="150" height="150">
+                        </div>
+                        <button class="product-quick-add" data-product="Gold-Rimmed Sunglasses">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                            Quick Add
+                        </button>
+                        <div class="product-details">
+                            <h3 class="product-title">Designer Sunglasses</h3>
+                            <div class="product-rating">★★★★☆</div>
+                            <span class="product-price">₹1,899</span>
+                        </div>
+                    </div>
+
+                    <!-- Row 1 / Product 4 -->
+                    <div class="product-card">
+                        <span class="product-tag" style="background-color: var(--success);">New</span>
+                        <div class="product-image-wrapper">
+                            <img src="assets/best-keyboard.png" alt="Mechanical Keyboard" class="product-image" width="150" height="150">
+                        </div>
+                        <button class="product-quick-add" data-product="Minimalist Keyboard">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                            Quick Add
+                        </button>
+                        <div class="product-details">
+                            <h3 class="product-title">Mechanical Keyboard</h3>
+                            <div class="product-rating">★★★★★</div>
+                            <span class="product-price">₹4,499</span>
+                        </div>
+                    </div>
+
+                    <!-- Row 2 / Product 5 -->
+                    <div class="product-card">
+                        <span class="product-tag" style="background-color: var(--accent); color: var(--primary);">Sale</span>
+                        <div class="product-image-wrapper">
+                            <img src="assets/deal-backpack.png" alt="Minimalist Backpack" class="product-image" width="150" height="150">
+                        </div>
+                        <button class="product-quick-add" data-product="Minimalist Backpack">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                            Quick Add
+                        </button>
+                        <div class="product-details">
+                            <h3 class="product-title">Urban Backpack</h3>
+                            <div class="product-rating">★★★★☆</div>
+                            <span class="product-price">₹1,999</span>
+                        </div>
+                    </div>
+
+                    <!-- Row 2 / Product 6 -->
+                    <div class="product-card">
+                        <span class="product-tag">Premium</span>
+                        <div class="product-image-wrapper">
+                            <img src="assets/deal-headphones.png" alt="Wireless Headphones" class="product-image" width="150" height="150">
+                        </div>
+                        <button class="product-quick-add" data-product="Wireless Headphones">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                            Quick Add
+                        </button>
+                        <div class="product-details">
+                            <h3 class="product-title">Wireless Headphones</h3>
+                            <div class="product-rating">★★★★★</div>
+                            <span class="product-price">₹4,999</span>
+                        </div>
+                    </div>
+
+                    <!-- Row 2 / Product 7 -->
+                    <div class="product-card">
+                        <span class="product-tag">Active</span>
+                        <div class="product-image-wrapper">
+                            <img src="assets/deal-shoes.png" alt="Running Shoes" class="product-image" width="150" height="150">
+                        </div>
+                        <button class="product-quick-add" data-product="Premium Running Shoes">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                            Quick Add
+                        </button>
+                        <div class="product-details">
+                            <h3 class="product-title">Running Shoes</h3>
+                            <div class="product-rating">★★★★☆</div>
+                            <span class="product-price">₹2,299</span>
+                        </div>
+                    </div>
+
+                    <!-- Row 2 / Product 8 -->
+                    <div class="product-card">
+                        <span class="product-tag" style="background-color: var(--success);">New</span>
+                        <div class="product-image-wrapper">
+                            <img src="assets/deal-smartwatch.png" alt="Sleek Smartwatch" class="product-image" width="150" height="150">
+                        </div>
+                        <button class="product-quick-add" data-product="Sleek Smartwatch">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                            Quick Add
+                        </button>
+                        <div class="product-details">
+                            <h3 class="product-title">Smartwatch Series 5</h3>
+                            <div class="product-rating">★★★★★</div>
+                            <span class="product-price">₹3,999</span>
+                        </div>
+                    </div>
+
+                    <!-- Row 3 / Product 9 -->
+                    <div class="product-card">
+                        <span class="product-tag">Exclusive</span>
+                        <div class="product-image-wrapper">
+                            <img src="assets/best-perfume.png" alt="Signature Oud Cologne" class="product-image" width="150" height="150">
+                        </div>
+                        <button class="product-quick-add" data-product="Signature Oud Cologne">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                            Quick Add
+                        </button>
+                        <div class="product-details">
+                            <h3 class="product-title">Oud Cologne</h3>
+                            <div class="product-rating">★★★★★</div>
+                            <span class="product-price">₹4,299</span>
+                        </div>
+                    </div>
+
+                    <!-- Row 3 / Product 10 -->
+                    <div class="product-card">
+                        <span class="product-tag">Classic</span>
+                        <div class="product-image-wrapper">
+                            <img src="assets/best-wallet.png" alt="Bifold Leather Wallet" class="product-image" width="150" height="150">
+                        </div>
+                        <button class="product-quick-add" data-product="Bifold Leather Wallet">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                            Quick Add
+                        </button>
+                        <div class="product-details">
+                            <h3 class="product-title">Bifold Leather Wallet</h3>
+                            <div class="product-rating">★★★★★</div>
+                            <span class="product-price">₹1,499</span>
+                        </div>
+                    </div>
+
+                    <!-- Row 3 / Product 11 -->
+                    <div class="product-card">
+                        <span class="product-tag">Classic</span>
+                        <div class="product-image-wrapper">
+                            <img src="assets/best-sunglasses.png" alt="Classic Aviator Shades" class="product-image" width="150" height="150">
+                        </div>
+                        <button class="product-quick-add" data-product="Classic Aviator Shades">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                            Quick Add
+                        </button>
+                        <div class="product-details">
+                            <h3 class="product-title">Aviator Shades</h3>
+                            <div class="product-rating">★★★★☆</div>
+                            <span class="product-price">₹2,199</span>
+                        </div>
+                    </div>
+
+                    <!-- Row 3 / Product 12 -->
+                    <div class="product-card">
+                        <span class="product-tag" style="background-color: var(--primary-light); color: var(--text-light);">Pro</span>
+                        <div class="product-image-wrapper">
+                            <img src="assets/best-keyboard.png" alt="Compact Mechanical Keyboard" class="product-image" width="150" height="150">
+                        </div>
+                        <button class="product-quick-add" data-product="Compact Mechanical Keyboard">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                            Quick Add
+                        </button>
+                        <div class="product-details">
+                            <h3 class="product-title">Compact Keyboard</h3>
+                            <div class="product-rating">★★★★★</div>
+                            <span class="product-price">₹3,799</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <!-- Deals of the Day Section -->
+        <section class="section-margin" id="deals">
+            <div class="container">
+                <div class="deals-section">
+                    <div class="deals-grid">
+                        <!-- Info Panel -->
+                        <div class="deals-info">
+                            <h2 class="deals-header-title">Deals of<br>the Day</h2>
+                            <p class="deals-desc">Don't miss today's exclusive offers! Limited quantities left.</p>
+                            
+                            <!-- Countdown Timer -->
+                            <div class="deals-timer" id="countdownTimer">
+                                <div class="timer-box">
+                                    <span class="timer-num" id="hours">08</span>
+                                    <span class="timer-label">Hours</span>
+                                </div>
+                                <div class="timer-box">
+                                    <span class="timer-num" id="minutes">45</span>
+                                    <span class="timer-label">Mins</span>
+                                </div>
+                                <div class="timer-box">
+                                    <span class="timer-num" id="seconds">30</span>
+                                    <span class="timer-label">Secs</span>
+                                </div>
+                            </div>
+                            
+                            <a href="#" class="btn btn-primary">Shop Deals</a>
+                        </div>
+
+                        <!-- Deals Product Cards -->
+                        <div class="deals-products">
+                            <!-- Card 1 -->
+                            <div class="deal-card">
+                                <span class="deal-badge">40% OFF</span>
+                                <div class="deal-image-wrapper">
+                                    <img src="assets/deal-headphones.png" alt="Premium Wireless Headphones" class="deal-image" width="150" height="150">
+                                </div>
+                                <div class="deal-details">
+                                    <h3 class="deal-title">Wireless Headphones</h3>
+                                    <div class="deal-rating">
+                                        <span>★</span><span>★</span><span>★</span><span>★</span><span style="color: #cbd5e1;">★</span>
+                                    </div>
+                                    <div class="deal-prices">
+                                        <span class="deal-price-current">₹1,499</span>
+                                        <span class="deal-price-old">₹2,499</span>
+                                    </div>
+                                    <span class="fomo-stock-label">🔥 Only 3 left in stock</span>
+                                    <span class="fomo-view-label">👁️ 142 people bought today</span>
+                                    <button class="deal-buy-btn" data-product="Wireless Headphones" style="margin-top: 10px;">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                                        Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Card 2 -->
+                            <div class="deal-card">
+                                <span class="deal-badge">40% OFF</span>
+                                <div class="deal-image-wrapper">
+                                    <img src="assets/deal-smartwatch.png" alt="Sleek Smartwatch" class="deal-image" width="150" height="150">
+                                </div>
+                                <div class="deal-details">
+                                    <h3 class="deal-title">Sleek Smartwatch</h3>
+                                    <div class="deal-rating">
+                                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                                    </div>
+                                    <div class="deal-prices">
+                                        <span class="deal-price-current">₹2,999</span>
+                                        <span class="deal-price-old">₹4,999</span>
+                                    </div>
+                                    <span class="fomo-stock-label">🔥 Only 5 left in stock</span>
+                                    <span class="fomo-view-label">👁️ 241 people viewing this</span>
+                                    <button class="deal-buy-btn" data-product="Sleek Smartwatch" style="margin-top: 10px;">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                                        Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Card 3 -->
+                            <div class="deal-card">
+                                <span class="deal-badge">50% OFF</span>
+                                <div class="deal-image-wrapper">
+                                    <img src="assets/deal-backpack.png" alt="Minimalist Backpack" class="deal-image" width="150" height="150">
+                                </div>
+                                <div class="deal-details">
+                                    <h3 class="deal-title">Minimalist Backpack</h3>
+                                    <div class="deal-rating">
+                                        <span>★</span><span>★</span><span>★</span><span>★</span><span style="color: #cbd5e1;">★</span>
+                                    </div>
+                                    <div class="deal-prices">
+                                        <span class="deal-price-current">₹999</span>
+                                        <span class="deal-price-old">₹1,999</span>
+                                    </div>
+                                    <span class="fomo-stock-label">🔥 Only 2 left in stock</span>
+                                    <span class="fomo-view-label">👁️ 89 people viewing right now</span>
+                                    <button class="deal-buy-btn" data-product="Minimalist Backpack" style="margin-top: 10px;">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                                        Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Card 4 -->
+                            <div class="deal-card">
+                                <span class="deal-badge">40% OFF</span>
+                                <div class="deal-image-wrapper">
+                                    <img src="assets/deal-shoes.png" alt="Premium Running Shoes" class="deal-image" width="150" height="150">
+                                </div>
+                                <div class="deal-details">
+                                    <h3 class="deal-title">Running Shoes</h3>
+                                    <div class="deal-rating">
+                                        <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+                                    </div>
+                                    <div class="deal-prices">
+                                        <span class="deal-price-current">₹1,299</span>
+                                        <span class="deal-price-old">₹2,199</span>
+                                    </div>
+                                    <span class="fomo-stock-label">🔥 Selling out fast!</span>
+                                    <span class="fomo-view-label">👁️ 156 orders in last 4 hours</span>
+                                    <button class="deal-buy-btn" data-product="Running Shoes" style="margin-top: 10px;">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                                        Add to Cart
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- New Arrivals Section -->
+        <section class="section-margin" id="new-arrivals">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <span class="collection-tag" style="color:var(--accent); font-weight:700; letter-spacing:1px; font-size:0.8rem; text-transform:uppercase;">Fresh Drops</span>
+                        <h2 class="section-title" style="margin-bottom:8px;">New Arrivals</h2>
+                        <p class="section-subtitle">Be the first to secure our latest premium, handcrafted design updates</p>
+                    </div>
+                    <a href="#" class="view-all-link">Shop New Drops</a>
+                </div>
+
+                <div class="best-sellers-grid">
+                    <!-- New 1 -->
+                    <div class="product-card">
+                        <span class="product-tag" style="background-color: var(--success); color: var(--text-light);">New</span>
+                        <div class="product-image-wrapper">
+                            <img src="assets/best-keyboard.png" alt="Wood Grain Keycaps Set" class="product-image" width="150" height="150">
+                        </div>
+                        <button class="product-quick-add" data-product="Wood Grain Keycaps Set">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                            Quick Add
+                        </button>
+                        <div class="product-details">
+                            <h3 class="product-title">Wood Grain Keycaps</h3>
+                            <div class="product-rating">★★★★★</div>
+                            <span class="product-price">₹2,499</span>
+                        </div>
+                    </div>
+
+                    <!-- New 2 -->
+                    <div class="product-card">
+                        <span class="product-tag" style="background-color: var(--success); color: var(--text-light);">New</span>
+                        <div class="product-image-wrapper">
+                            <img src="assets/best-perfume.png" alt="Santal Cologne Spray" class="product-image" width="150" height="150">
+                        </div>
+                        <button class="product-quick-add" data-product="Santal Cologne Spray">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                            Quick Add
+                        </button>
+                        <div class="product-details">
+                            <h3 class="product-title">Santal Cologne Spray</h3>
+                            <div class="product-rating">★★★★★</div>
+                            <span class="product-price">₹3,999</span>
+                        </div>
+                    </div>
+
+                    <!-- New 3 -->
+                    <div class="product-card">
+                        <span class="product-tag" style="background-color: var(--success); color: var(--text-light);">New</span>
+                        <div class="product-image-wrapper">
+                            <img src="assets/best-wallet.png" alt="Tan Leather Travel Sleeve" class="product-image" width="150" height="150">
+                        </div>
+                        <button class="product-quick-add" data-product="Tan Leather Travel Sleeve">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                            Quick Add
+                        </button>
+                        <div class="product-details">
+                            <h3 class="product-title">Leather Travel Sleeve</h3>
+                            <div class="product-rating">★★★★☆</div>
+                            <span class="product-price">₹1,899</span>
+                        </div>
+                    </div>
+
+                    <!-- New 4 -->
+                    <div class="product-card">
+                        <span class="product-tag" style="background-color: var(--success); color: var(--text-light);">New</span>
+                        <div class="product-image-wrapper">
+                            <img src="assets/best-sunglasses.png" alt="Black Matte Shades" class="product-image" width="150" height="150">
+                        </div>
+                        <button class="product-quick-add" data-product="Black Matte Shades">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                            Quick Add
+                        </button>
+                        <div class="product-details">
+                            <h3 class="product-title">Black Matte Shades</h3>
+                            <div class="product-rating">★★★★★</div>
+                            <span class="product-price">₹2,299</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- The KV Story Section -->
+        <section class="section-margin" id="about">
+            <div class="container story-grid">
+                <div class="story-image-container">
+                    <img src="assets/story-brand.png" alt="KV Brand Story Workshop" class="story-image" width="550" height="520">
+                </div>
+                <div class="story-content">
+                    <h2 class="story-heading">The KV Story</h2>
+                    <p class="story-desc">Founded with a simple mission: to bridge the gap between high-end design aesthetics and direct-to-consumer accessibility. We craft minimal goods that fit seamlessly into your everyday workflow.</p>
+                    
+                    <!-- Vertical Timeline -->
+                    <div class="timeline">
+                        <!-- Item 1 -->
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <h3 class="timeline-year">2020 — Brand Spark</h3>
+                            <p class="timeline-text">KV Store starts inside a small, local workshop designing custom desk items and accessories.</p>
+                        </div>
+                        <!-- Item 2 -->
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <h3 class="timeline-year">2022 — Expanding Horizons</h3>
+                            <p class="timeline-text">Introducing electronics and lifestyle categories, scaling our operations to 100k+ global orders.</p>
+                        </div>
+                        <!-- Item 3 -->
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <h3 class="timeline-year">2025 — Premium Upgrade</h3>
+                            <p class="timeline-text">A complete identity refresh, solidifying a layout focused on top-tier raw craftsmanship.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Promise Section -->
+        <section class="section-margin">
+            <div class="container">
+                <div class="section-header text-center" style="justify-content: center; align-items: center; flex-direction: column; margin-bottom: 50px;">
+                    <h2 class="section-title">Our Promise</h2>
+                    <p class="section-subtitle">The fundamental standards we follow across every single product cycle</p>
+                </div>
+
+                <div class="promise-grid">
+                    <!-- Promise 1 -->
+                    <div class="promise-card">
+                        <div class="promise-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+                        </div>
+                        <h3 class="promise-title">Meticulous Sourcing</h3>
+                        <p class="promise-desc">We secure only premium woods, metals, and genuine materials.</p>
+                    </div>
+
+                    <!-- Promise 2 -->
+                    <div class="promise-card">
+                        <div class="promise-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                        </div>
+                        <h3 class="promise-title">Hand-Inspected</h3>
+                        <p class="promise-desc">Every piece passes a strict manual safety and assembly check.</p>
+                    </div>
+
+                    <!-- Promise 3 -->
+                    <div class="promise-card">
+                        <div class="promise-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 0 0-7.38 16.75A2 2 0 0 1 4 20v2h2a2 2 0 0 1 1.25-.62A10 10 0 1 0 12 2z"></path></svg>
+                        </div>
+                        <h3 class="promise-title">Sustainable Packaging</h3>
+                        <p class="promise-desc">Biodegradable and zero plastic packaging guidelines.</p>
+                    </div>
+
+                    <!-- Promise 4 -->
+                    <div class="promise-card">
+                        <div class="promise-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path></svg>
+                        </div>
+                        <h3 class="promise-title">Ethical Labor</h3>
+                        <p class="promise-desc">Guaranteeing secure and healthy wages for all our creators.</p>
+                    </div>
+
+                    <!-- Promise 5 -->
+                    <div class="promise-card">
+                        <div class="promise-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+                        </div>
+                        <h3 class="promise-title">Lifetime Promise</h3>
+                        <p class="promise-desc">We offer standard warranty setups on core structure materials.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Customer Reviews Section -->
+        <section class="section-margin">
+            <div class="container">
+                <div class="reviews-summary">
+                    <span class="reviews-score">4.9</span>
+                    <div class="reviews-stars">★★★★★</div>
+                    <p class="reviews-count">Voted by 12,000+ Verified Buyers Globally</p>
+                </div>
+
+                <div class="reviews-grid">
+                    <!-- Card 1 -->
+                    <div class="review-card">
+                        <span class="review-quote">“</span>
+                        <div class="review-rating">★★★★★</div>
+                        <p class="review-text">Absolutely outstanding quality. The leather cardholder is minimal, premium, and holds all my essential cards perfectly. Highly recommend!</p>
+                        <div class="review-author">
+                            <div class="review-avatar">VK</div>
+                            <div>
+                                <h4 class="review-author-name">Vikram K. <span class="review-verified">✓</span></h4>
+                                <span class="text-muted" style="font-size: 0.8rem;">Verified Buyer</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div class="review-card">
+                        <span class="review-quote">“</span>
+                        <div class="review-rating">★★★★★</div>
+                        <p class="review-text">I bought the mechanical keyboard and the sunglasses. Fast shipping and the keyboard feels incredibly responsive. KV Store has become my go-to shop!</p>
+                        <div class="review-author">
+                            <div class="review-avatar">AS</div>
+                            <div>
+                                <h4 class="review-author-name">Anjali S. <span class="review-verified">✓</span></h4>
+                                <span class="text-muted" style="font-size: 0.8rem;">Verified Buyer</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Card 3 -->
+                    <div class="review-card">
+                        <span class="review-quote">“</span>
+                        <div class="review-rating">★★★★☆</div>
+                        <p class="review-text">Very pleased with the customer support. My order had a slight delay, but they resolved it instantly and even offered a free shipping voucher for my next order.</p>
+                        <div class="review-author">
+                            <div class="review-avatar">RD</div>
+                            <div>
+                                <h4 class="review-author-name">Rahul D. <span class="review-verified">✓</span></h4>
+                                <span class="text-muted" style="font-size: 0.8rem;">Verified Buyer</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="section-margin" id="faq">
+            <div class="container">
+                <div class="section-header text-center" style="justify-content: center; align-items: center; flex-direction: column; margin-bottom: 50px;">
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                    <p class="section-subtitle">Answers to common questions regarding orders, policies, and materials</p>
+                </div>
+
+                <div class="faq-container">
+                    <!-- FAQ 1 -->
+                    <div class="faq-item">
+                        <button class="faq-header">
+                            <span>How long does delivery take?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-content">
+                            <p class="faq-answer">Domestic shipping typically takes 3-5 business days. Express shipping options are available at checkout for delivery within 24-48 hours depending on your region.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 2 -->
+                    <div class="faq-item">
+                        <button class="faq-header">
+                            <span>What is your return policy?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-content">
+                            <p class="faq-answer">We offer a 30-day return policy. If you're not fully satisfied with your purchase, you can contact us to initiate a return and receive a refund or exchange.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 3 -->
+                    <div class="faq-item">
+                        <button class="faq-header">
+                            <span>Are my payments secure?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-content">
+                            <p class="faq-answer">Yes. All checkout processes are encrypted and processed through industry-standard payment providers. We support UPI, credit/debit cards, wallets, and Netbanking.</p>
+                        </div>
+                    </div>
+
+                    <!-- FAQ 4 -->
+                    <div class="faq-item">
+                        <button class="faq-header">
+                            <span>Do you ship internationally?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-content">
+                            <p class="faq-answer">We currently focus on delivery across India. We plan to roll out international shipping services soon. Subscribe to our newsletter to receive updates on international shipping launch.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Premium CTA Section -->
+        <section class="section-margin">
+            <div class="container">
+                <div class="premium-cta">
+                    <div class="premium-cta-content">
+                        <h2 class="premium-cta-title">Redefine Your Everyday Essentials</h2>
+                        <p class="premium-cta-desc">Join millions of shoppers finding curated designs, lifetime warranties, and unbeatable prices.</p>
+                        <a href="#best-sellers" class="btn btn-primary">Explore Collection</a>
+                    </div>
+                </div>
+            </div>
+        <!-- Instagram Gallery Section -->
+        <section class="section-margin" id="instagram-gallery" style="background-color: var(--bg-card); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); padding: 60px 0;">
+            <div class="container">
+                <div class="section-header text-center" style="justify-content: center; align-items: center; flex-direction: column; margin-bottom: 40px;">
+                    <span class="collection-tag" style="color:var(--accent); font-weight:700; letter-spacing:1px; font-size:0.8rem; text-transform:uppercase;">Social Proof</span>
+                    <h2 class="section-title">#KVStoreLifestyle</h2>
+                    <p class="section-subtitle">Follow us on Instagram and share your setup to get featured!</p>
+                </div>
+                
+                <div class="instagram-grid">
+                    <div class="instagram-card">
+                        <img src="assets/banner-luxury.png" alt="Lifestyle Look 1" class="instagram-img">
+                        <div class="instagram-overlay">
+                            <span>@kvstore_lifestyle</span>
+                        </div>
+                    </div>
+                    <div class="instagram-card">
+                        <img src="assets/story-brand.png" alt="Lifestyle Look 2" class="instagram-img">
+                        <div class="instagram-overlay">
+                            <span>@kvstore_lifestyle</span>
+                        </div>
+                    </div>
+                    <div class="instagram-card">
+                        <img src="assets/hero-showcase.png" alt="Lifestyle Look 3" class="instagram-img">
+                        <div class="instagram-overlay">
+                            <span>@kvstore_lifestyle</span>
+                        </div>
+                    </div>
+                    <div class="instagram-card">
+                        <img src="assets/cat-accessories.png" alt="Lifestyle Look 4" class="instagram-img">
+                        <div class="instagram-overlay">
+                            <span>@kvstore_lifestyle</span>
+                        </div>
+                    </div>
+                    <div class="instagram-card">
+                        <img src="assets/cat-beauty.png" alt="Lifestyle Look 5" class="instagram-img">
+                        <div class="instagram-overlay">
+                            <span>@kvstore_lifestyle</span>
+                        </div>
+                    </div>
+                    <div class="instagram-card">
+                        <img src="assets/cat-kitchen.png" alt="Lifestyle Look 6" class="instagram-img">
+                        <div class="instagram-overlay">
+                            <span>@kvstore_lifestyle</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container footer-grid">
+            <!-- Brand Column -->
+            <div class="footer-brand">
+                <a href="#" class="footer-logo">
+                    <div class="logo-icon" style="background-color: var(--accent); color: var(--primary);">K</div>
+                    <span>KV Store</span>
+                </a>
+                <p class="footer-desc">Delivering high quality products at unbeatable prices. Your ultimate one-stop shopping destination.</p>
+                <div class="footer-socials">
+                    <a href="#" class="social-icon" aria-label="Facebook">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                    </a>
+                    <a href="#" class="social-icon" aria-label="Instagram">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line></svg>
+                    </a>
+                    <a href="#" class="social-icon" aria-label="Twitter">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"></path></svg>
+                    </a>
+                    <a href="#" class="social-icon" aria-label="YouTube">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33 2.78 2.78 0 0 0 1.95 1.96C5.12 19.5 12 19.5 12 19.5s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96 29 29 0 0 0 .46-5.33 29 29 0 0 0-.46-5.33z"></path><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"></polygon></svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Links 1 -->
+            <div>
+                <h4 class="footer-heading">Information</h4>
+                <ul class="footer-links">
+                    <li><a href="#" class="footer-link">About Us</a></li>
+                    <li><a href="#" class="footer-link">Careers</a></li>
+                    <li><a href="#" class="footer-link">Privacy Policy</a></li>
+                    <li><a href="#" class="footer-link">Terms & Conditions</a></li>
+                </ul>
+            </div>
+
+            <!-- Links 2 -->
+            <div>
+                <h4 class="footer-heading">Customer Service</h4>
+                <ul class="footer-links">
+                    <li><a href="#" class="footer-link">Contact Us</a></li>
+                    <li><a href="#" class="footer-link">Returns</a></li>
+                    <li><a href="#" class="footer-link">Shipping Policy</a></li>
+                    <li><a href="#" class="footer-link">FAQs</a></li>
+                </ul>
+            </div>
+
+            <!-- Links 3 -->
+            <div>
+                <h4 class="footer-heading">My Account</h4>
+                <ul class="footer-links">
+                    <li><a href="#" class="footer-link">My Orders</a></li>
+                    <li><a href="#" class="footer-link">Wishlist</a></li>
+                    <li><a href="#" class="footer-link">Track Order</a></li>
+                    <li><a href="#" class="footer-link">Help Center</a></li>
+                </ul>
+            </div>
+
+            <!-- Newsletter -->
+            <div class="footer-newsletter">
+                <h4 class="footer-heading">Follow Us</h4>
+                <p style="color: rgba(255,255,255,0.7); margin-bottom: 10px;">Subscribe to our newsletter for exclusive deals and updates!</p>
+                <form class="newsletter-form" id="newsletterForm" onsubmit="event.preventDefault();">
+                    <input type="email" placeholder="Your email address" class="newsletter-input" required id="newsletterEmail">
+                    <button type="submit" class="btn btn-primary" style="width: 100%; border-radius: var(--border-radius-sm);">Subscribe</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <span>&copy; 2025 KV Store. All rights reserved.</span>
+            <div class="footer-payment-icons">
+                <svg width="34" height="22" viewBox="0 0 36 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="background: rgba(255,255,255,0.1); padding: 2px 4px; border-radius: 4px; color: white;"><rect width="36" height="24" rx="2" fill="none"/><path d="M14.5 12h7m-7 3h7m-8-6h9" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                <svg width="34" height="22" viewBox="0 0 36 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="background: rgba(255,255,255,0.1); padding: 2px 4px; border-radius: 4px; color: white;"><rect width="36" height="24" rx="2" fill="none"/><circle cx="15" cy="12" r="5" fill="currentColor" fill-opacity="0.6"/><circle cx="21" cy="12" r="5" fill="currentColor" fill-opacity="0.6"/></svg>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Drawer Modal -->
+    <div class="cart-drawer-overlay" id="cartOverlay"></div>
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-drawer-header">
+            <h3 class="cart-drawer-title">Shopping Cart</h3>
+            <button class="cart-drawer-close" id="cartCloseBtn" aria-label="Close Cart">✕</button>
+        </div>
+        
+        <!-- Step Progress Bar -->
+        <div class="checkout-steps">
+            <div class="step active" id="stepIndicator-1">
+                <span class="step-num">1</span>
+                <span class="step-label">Cart</span>
+            </div>
+            <div class="step" id="stepIndicator-2">
+                <span class="step-num">2</span>
+                <span class="step-label">Address</span>
+            </div>
+            <div class="step" id="stepIndicator-3">
+                <span class="step-num">3</span>
+                <span class="step-label">Payment</span>
+            </div>
+            <div class="step" id="stepIndicator-4">
+                <span class="step-num">4</span>
+                <span class="step-label">Confirm</span>
+            </div>
+        </div>
+
+        <!-- Step 1: Cart Items & Cross Sell -->
+        <div class="checkout-step-pane active" id="stepPane-1">
+            <div class="cart-items-container" id="cartItemsContainer">
+                <p class="cart-empty-message">Your cart is empty.</p>
+            </div>
+
+            <!-- Cross Selling Section -->
+            <div class="cross-sell-section" id="crossSellContainer" style="display: none;">
+                <h4 class="cross-sell-title">Frequently Bought Together</h4>
+                <div class="cross-sell-list" id="crossSellList">
+                    <!-- Dynamic recommendation goes here -->
+                </div>
+            </div>
+
+            <div class="cart-drawer-footer">
+                <div class="cart-subtotal">
+                    <span>Subtotal:</span>
+                    <span id="cartSubtotalValue">₹0</span>
+                </div>
+                <button class="btn btn-primary checkout-btn" id="toAddressBtn" style="width:100%;">Proceed to Address</button>
+            </div>
+        </div>
+
+        <!-- Step 2: Address Details -->
+        <div class="checkout-step-pane" id="stepPane-2">
+            <form class="checkout-form" id="addressForm" onsubmit="event.preventDefault();">
+                <div class="form-group">
+                    <label class="form-label" for="custName">Full Name *</label>
+                    <input type="text" id="custName" class="form-input" placeholder="Enter full name" required>
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="custPhone">Phone Number *</label>
+                    <input type="tel" id="custPhone" class="form-input" placeholder="10-digit mobile number" required pattern="[0-9]{10}">
+                </div>
+                <div class="form-group">
+                    <label class="form-label" for="custAddress">Delivery Address *</label>
+                    <textarea id="custAddress" class="form-input" placeholder="House number, Street, Area, Landmark" required style="resize:none; height:80px;"></textarea>
+                </div>
+                <div class="form-grid-2">
+                    <div class="form-group">
+                        <label class="form-label" for="custCity">City *</label>
+                        <input type="text" id="custCity" class="form-input" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="custPincode">Pincode *</label>
+                        <input type="text" id="custPincode" class="form-input" required pattern="[0-9]{6}">
+                    </div>
+                </div>
+                
+                <div class="checkout-pane-actions">
+                    <button type="button" class="btn btn-outline" id="backToCartBtn" style="flex:1;">Back</button>
+                    <button type="submit" class="btn btn-primary" id="submitAddressBtn" style="flex:1;">Proceed to Pay</button>
+                </div>
+            </form>
+        </div>
+
+        <!-- Step 3: Payment Method -->
+        <div class="checkout-step-pane" id="stepPane-3">
+            <h4 style="margin-bottom:16px; color:var(--primary); font-weight:700;">Select Payment Method</h4>
+            <div class="payment-options">
+                <label class="payment-option-card active" id="payOptCOD">
+                    <input type="radio" name="paymentMethod" value="COD" checked>
+                    <div class="payment-option-details">
+                        <span class="payment-option-title">Cash on Delivery (COD)</span>
+                        <span class="payment-option-desc">Pay with cash when order is delivered.</span>
+                    </div>
+                </label>
+                <label class="payment-option-card" id="payOptUPI">
+                    <input type="radio" name="paymentMethod" value="UPI">
+                    <div class="payment-option-details">
+                        <span class="payment-option-title">UPI / QR Code</span>
+                        <span class="payment-option-desc">Pay instantly using GPay or PhonePe.</span>
+                    </div>
+                </label>
+                <label class="payment-option-card" id="payOptCARD">
+                    <input type="radio" name="paymentMethod" value="CARD">
+                    <div class="payment-option-details">
+                        <span class="payment-option-title">Credit / Debit Card</span>
+                        <span class="payment-option-desc">Secure online payment portal.</span>
+                    </div>
+                </label>
+            </div>
+
+            <div class="order-summary-box" style="background:var(--bg-light); padding:16px; border-radius:var(--border-radius-sm); margin-bottom:20px; border:1px solid var(--border-color);">
+                <h5 style="font-weight:700; margin-bottom:8px; border-bottom:1px solid var(--border-color); padding-bottom:4px; color:var(--primary);">Order Summary</h5>
+                <div class="summary-line" style="display:flex; justify-content:space-between; margin-bottom:4px; font-size:0.9rem;"><span>Items Total:</span><span id="summaryItemsTotal">₹0</span></div>
+                <div class="summary-line" style="display:flex; justify-content:space-between; margin-bottom:4px; font-size:0.9rem;"><span>Delivery Fee:</span><span style="color:var(--success); font-weight:600;">FREE</span></div>
+                <div class="summary-line total" style="display:flex; justify-content:space-between; margin-top:8px; padding-top:8px; border-top:1px dashed var(--border-color); font-weight:800; font-size:1.05rem; color:var(--primary);"><span>Total Payable:</span><span id="summaryGrandTotal">₹0</span></div>
+            </div>
+
+            <div class="checkout-pane-actions">
+                <button type="button" class="btn btn-outline" id="backToAddressBtn" style="flex:1;">Back</button>
+                <button type="button" class="btn btn-primary" id="placeOrderBtn" style="flex:1;">Place Order</button>
+            </div>
+        </div>
+
+        <!-- Step 4: Order Confirmation Success -->
+        <div class="checkout-step-pane" id="stepPane-4" style="text-align:center; padding: 40px 10px;">
+            <div class="order-success-icon" style="width:64px; height:64px; background-color:var(--success); color:white; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:2rem; margin:0 auto 20px auto; font-weight:bold;">✓</div>
+            <h3 style="color:var(--primary); font-size:1.4rem; font-weight:800; margin-bottom:12px;">Order Placed!</h3>
+            <p style="color:var(--text-muted); margin-bottom:24px; font-size:0.9rem; line-height:1.5;">Thank you. Your order ID is <strong id="successOrderId">#KV-10824</strong>. We will contact you shortly to confirm your delivery details.</p>
+            <button class="btn btn-primary" id="continueShoppingBtn" style="width:100%;">Continue Shopping</button>
+        </div>
+    </div>
+
+    <!-- Floating WhatsApp Support Button -->
+    <a href="https://wa.me/919999999999?text=Hello%20KV%20Store%2C%20I%20have%20a%20query%20regarding..." class="whatsapp-float-btn" target="_blank" aria-label="Chat on WhatsApp">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" style="display:block; margin:0;"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397.01 12.008.01c3.202.001 6.212 1.246 8.477 3.514 2.266 2.268 3.507 5.28 3.505 8.484-.004 6.657-5.34 11.997-11.953 11.997-2.005-.001-3.973-.502-5.73-1.45L0 24zm6.59-4.846c1.6.95 3.188 1.449 4.825 1.451 5.436 0 9.86-4.42 9.863-9.864.002-2.637-1.019-5.117-2.875-6.973-1.858-1.857-4.339-2.875-6.976-2.875-5.437 0-9.861 4.421-9.863 9.865-.001 1.716.463 3.39 1.342 4.866l-.995 3.635 3.729-.978zm11.587-7.794c-.269-.134-1.593-.787-1.839-.877-.247-.09-.427-.134-.607.134-.18.269-.696.877-.853 1.055-.157.179-.315.202-.584.067-.27-.134-1.138-.419-2.167-1.338-.802-.716-1.343-1.6-1.5-1.869-.158-.269-.017-.415.118-.548.121-.121.27-.315.405-.472.135-.157.18-.27.27-.449.09-.18.045-.337-.022-.472-.068-.135-.607-1.462-.832-2.001-.219-.527-.44-.455-.607-.464-.157-.008-.337-.009-.517-.009s-.472.067-.719.337c-.247.27-.944.922-.944 2.249s.966 2.607 1.101 2.787c.135.179 1.902 2.905 4.608 4.072.643.278 1.146.444 1.536.568.646.206 1.233.177 1.697.108.518-.077 1.593-.652 1.819-1.282.225-.63.225-1.17.157-1.282-.067-.113-.247-.18-.517-.315z"/></svg>
+        <span class="whatsapp-tooltip">Need Help? Chat with us!</span>
+    </a>
+
+    <!-- Toast Notification Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Javascript -->
+    <script src="app.js"></script>
+</body>
+</html>
